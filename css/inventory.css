@@ -1,0 +1,604 @@
+body {
+    margin: 0;
+    font-family: 'Bebas Neue', sans-serif;
+    overflow-y:auto;
+}
+
+.hidden-row {
+    display: none;
+}
+
+.data-table th a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.data-table th a:hover {
+    text-decoration: underline;
+}
+
+
+
+.pagination a {
+    padding: 5px 10px;
+    border: 1px solid #ccc;
+    margin-right: 5px;
+    text-decoration: none;
+    color: inherit;
+}
+
+.pagination a:hover {
+    background-color: #f0f0f0;
+}
+
+.pagination span {
+    padding: 5px 10px;
+    background-color: #333;
+    color: white;
+}
+
+.title-part {
+    background-image: url(/images/bg-motor.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    border-bottom: 2px solid #fff;
+    padding: 13px 0;
+
+    width: 100vw;
+    font-family: 'Bebas Neue', sans-serif;
+    text-align: center;
+}
+
+.title-logo {
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    overflow: hidden;
+    margin: 0 15px; 
+}
+
+.title-part h1 {
+    margin: 0;
+    font-size: 2rem;
+    white-space: nowrap;
+}
+
+.d-flex {
+    display: flex;
+    align-items: center;
+    width: 100%; 
+}
+
+.justify-content-center {
+    justify-content: center;
+}
+
+.text-center {
+    text-align: center;
+}
+
+
+.dashboard-layout {
+    display: grid;
+    grid-template-columns: 200px 1fr 300px;
+    height: calc(100vh - 80px);
+}
+
+.sidebar {
+    background-color: #f4f4f4;
+    padding: 20px;
+    border-right: 1px solid #ccc;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.sidebar-tabs .tab {
+    padding: 10px;
+    margin-bottom: 10px;
+    margin-left: 10px;
+    background-color: #ddd;
+    cursor: pointer;
+    border-radius: 4px;
+    text-align: center;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 16px;
+}
+
+.sidebar-tabs .tab.active {
+    background-color: #999;
+    color: #fff;
+}
+
+.tab-buttons button {
+    padding: 10px;
+    margin-bottom: 10px;
+    background-color: #ddd;
+    color: #000;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 14px;
+    text-align: center;
+    transition: background 0.3s;
+    width: 100%;
+}
+
+.tab-buttons button:hover {
+    background-color: #999;
+    color: white;
+}
+
+.middle-column {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    padding-top: 60px;
+    background-image: url("/images/bg2-motor.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.date-picker {
+    position: relative;
+}
+
+.date-picker input {
+    padding: 8px;
+    border-radius: 4px;
+    border: 1px solid #888;
+    background-color: #eee;
+    font-family: 'Bebas Neue', sans-serif;
+}
+
+
+.main-content {
+    padding: 20px;
+    overflow-y: auto;
+    font-family: 'Bebas Neue', sans-serif;
+}
+
+.report-section {
+    padding: 20px;
+    background-color: #fdfdfd;
+    border-left: 1px solid #ccc;
+    overflow-y: auto;
+    font-family: 'Bebas Neue', sans-serif;
+}
+
+.card, .report-card {
+    background-color: white;
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 20px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+}
+
+.analytics-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.chart-container {
+    height: 200px;
+}
+
+.activities-section {
+    background-color: #fff;
+    padding: 20px; 
+    height: 250px;
+    overflow-y: auto; 
+}
+
+.activities-section h3 {
+    padding: 5px 5px;
+    font-size: 20px; 
+}
+
+.metrics-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.metric-box {
+    text-align: center;
+}
+
+.metric-value {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.metric-label {
+    font-size: 12px;
+    color: #555;
+}
+
+.activities-section {
+    margin-top: 20px;
+}
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 14px;
+}
+
+.data-table th, .data-table td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: left;
+}
+
+.status-active { color: green; }
+.status-warning { color: orange; }
+.status-critical { color: red; }
+.status-overstock { color: purple; }
+.status-review { color: gray; }
+
+.data-table button,
+.card button {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 14px;
+    padding: 6px 12px;
+    background-color: #ddd;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.data-table button:hover,
+.card button:hover {
+    background-color: #999;
+    color: white;
+}
+
+.data-table td:last-child {
+    text-align: center;
+}
+
+.data-table button.edit-btn {
+    display: inline-block;
+    margin: 0 auto;
+}
+
+.add-product-btn {
+    display: block;
+    margin-top: 17px;
+}
+
+.summary-tab{
+    overflow-y: auto;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.6);
+    justify-content: center;
+    align-items: center;
+    font-family: 'Bebas Neue', sans-serif;
+}
+  
+
+.modal.show {
+    display: flex;
+}
+
+
+.modal-content {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    width: 60%;
+    max-width: 700px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    font-family: 'Bebas Neue', sans-serif;
+    position: relative;
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+.modal h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #333;
+}
+  
+  .form-group {
+    margin-bottom: 16px;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .form-group label {
+    font-size: 18px;
+    margin-bottom: 6px;
+    color: #333;
+  }
+  
+  .form-group input {
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+  }
+  
+  .modal-btn {
+    width: 100%;
+    padding: 12px;
+    font-size: 18px;
+    background-color: red;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.2s ease;
+  }
+  
+  .modal-btn:hover {
+    background-color: darkred;
+  }
+  
+  .close-btn {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 28px;
+    cursor: pointer;
+    color: #333;
+    z-index: 10000;
+}
+  
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  
+button{
+    background-color: #7f7f7f;
+}
+
+.loading-modal-content {
+    background: none;
+    border: none;
+    box-shadow: none;
+  }
+  
+.modal-dialog {
+    max-height: 80vh; 
+}
+.loading-modal-content {
+    min-height: 300px; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url('/images/bg2-motor.png');
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    color: white;
+}
+
+.modal.show {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+  }
+
+
+  /* MODALS */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+.modal.show {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-content {
+    background-color: white;
+    margin: 10% auto;
+    padding: 20px;
+    border-radius: 8px;
+    width: 80%;
+    max-width: 600px;
+    position: relative;
+}
+
+.loading-modal-content {
+    background: none;
+    border: none;
+    box-shadow: none;
+  }
+
+  
+  
+.modal-dialog {
+    max-height: 80vh; 
+}
+.loading-modal-content {
+    min-height: 300px; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url('/images/bg2-motor.png');
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    color: white;
+}
+
+.modal.show {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .bundles-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+.bundleadd, .bundle-card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 180px;             
+    border-radius: 10px;
+}
+
+.bundleadd {
+    background: #f8f9fa;
+    border: 2px dashed #aaa;
+    cursor: pointer;
+}
+
+
+/* Bundles */
+.bundle-modal, .add-bundle-modal {
+    display: none; 
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.4); 
+}
+
+.bundle-modal .modal-content, .add-bundle-modal .modal-content {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    margin: 10% auto;
+    width: 70%;
+    max-width: 800px;
+}
+
+.close-btn {
+    color: #aaa;
+    font-size: 28px;
+    font-weight: bold;
+    position: absolute;
+    top: 10px;
+    right: 20px;
+}
+
+.close-btn:hover,
+.close-btn:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.bundle-card {
+    width: 100%;
+    max-width: 220px;
+    margin: 10px;
+    display: inline-block;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.bundle-image {
+    height: 180px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px 10px 0 0;
+    position: relative;
+}
+
+.bundle-radio {
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(255, 255, 255, 0.8);
+    padding: 4px 10px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+}
+
+
+.bundle-radio input[type="radio"] {
+    margin-right: 5px;
+}
+
+.bundle-label {
+    margin-top: 10px;
+    color: #fff;
+}
+
+.bundle-modal.show, .add-bundle-modal.show, .add-item-modal.show, .delete-item-modal.show {
+    display: flex !important;
+    justify-content: center;
+    align-items: center;
+}
+
+.bundle-modal, .add-bundle-modal, .add-item-modal, .delete-item-modal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+.bundle-modal .modal-content, .add-bundle-modal .modal-content, .add-item-modal .modal-content, .delete-item-modal .modal-content {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    margin: 10% auto;
+    width: 70%;
+    max-width: 800px;
+}
+
+.bundle-modal, .add-bundle-modal, .add-item-modal, .delete-item-modal {
+    transition: opacity 0.3s ease;
+    opacity: 0;
+}
+
+.bundle-modal.show, .add-bundle-modal.show, .add-item-modal.show, .delete-item-modal.show {
+    opacity: 1;
+}
+
+#dropdown-container select {
+    width: 100%;
+    padding: 8px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}

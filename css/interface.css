@@ -1,0 +1,215 @@
+body {
+    background-image: url('/images/bg2-motor.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+  }
+  
+/*header*/
+.title-part {
+    background-image: url(/images/bg-motor.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    border-bottom: 2px solid #fff;
+    padding: 13px 0;
+    color: white;
+    width: 100vw;
+    font-family: 'Bebas Neue', sans-serif;
+    text-align: center;
+  }
+  
+  .title-logo {
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    overflow: hidden;
+  }
+  
+  .title-part h1 {
+    margin: 0;
+    font-size: 2rem;
+    white-space: nowrap;
+  }
+  
+
+
+/*sales history button and total*/
+.main-container{
+    font-family: 'Bebas Neue', sans-serif;
+}
+
+.history {
+    text-align: right;
+}
+
+.total{
+    border: 2px solid black;
+    margin-top: 20px;
+    background-color: white;
+}
+
+.total-text{
+    padding: 20px 50px;
+}
+
+/*right side*/
+.purchase{
+    font-family: 'Bebas Neue', sans-serif;
+    background-image: url('/images/bg2-motor.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.cart{
+    background-color: white;
+}
+
+.flex-fill {
+    flex-grow: 1;
+}
+  
+.purchase .row {
+    min-height: auto;
+    display: flex; 
+}
+
+.border-dark {
+    border-color: #333; 
+}
+
+.p-3 {
+    padding: 15px;
+}
+
+h4, h5 {
+    margin-bottom: 15px;
+}
+
+/*left side*/
+.transaction{
+    font-family: 'Bebas Neue', sans-serif;
+}
+
+.details{
+    background-color: white;
+}
+
+/* Sales History */
+.custom-btn {
+    border: 2px solid #6c757d;
+    color: #6c757d;
+    background-color: transparent;
+    transition: all 0.3s ease;
+  }
+  
+
+.custom-btn:hover {
+    background-color: #fff;
+    color: #000000;
+    border-color: #6c757d; 
+}
+
+.btn{
+    padding: 20px 0;
+}
+
+/*salesHistoryModal*/
+#salesHistoryModal{
+    font-family: 'Bebas Neue', sans-serif;
+}
+
+
+/*checkout Modal*/
+#checkoutModal .modal-content{
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.2rem;
+}
+
+.modal-content {
+    display: flex;
+    padding: 20px;
+}
+
+.left-side, .right-side {
+    padding: 10px;
+}
+
+.left-side {
+    border-right: 2px solid #000;
+}
+
+.option-container {
+    margin-bottom: 10px;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table td {
+    padding: 5px;
+}
+
+.numpad {
+    display: flex;
+    align-items: stretch; 
+}
+
+.numpad .col-8 {
+    padding-right: 10px;
+}
+
+.numpad button {
+    width: 100%;
+    margin-bottom: 5px;
+}
+
+.numpad .col-4 {
+    padding-left: 10px;
+}
+
+.numpad .btn-success {
+    height: 100%; 
+}
+
+
+.payment-fields input {
+    margin-bottom: 10px;
+}
+
+.modal-header, .modal-footer {
+    background-color: #f8f9fa;
+}
+
+/*Loading Inventory Modal*/
+.loading-modal-content {
+    background: none;
+    border: none;
+    box-shadow: none;
+  }
+  
+.modal-dialog {
+    max-height: 80vh; 
+}
+.loading-modal-content {
+    min-height: 300px; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url('/images/bg2-motor.png');
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    color: white;
+    font-family: 'Bebas Neue', sans-serif;
+}
+
+.modal.show {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+  }

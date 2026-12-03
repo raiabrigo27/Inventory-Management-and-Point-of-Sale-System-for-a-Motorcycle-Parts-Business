@@ -1,0 +1,28 @@
+body {
+    background-color: #f8f9fa;
+    height: 100vh;
+    background-image: url(/images/bg-motor.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+.login-card {
+    width: 350px;
+    border: none;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.login-title {
+    letter-spacing: 2px;
+}
+.form-control {
+    padding: 10px 15px;
+}
+.btn-login {
+    letter-spacing: 1.5px;
+    padding: 10px;
+    background-color: #495057;
+}
+
+.login-form{
+    font-family: 'Bebas Neue', sans-serif;
+}
